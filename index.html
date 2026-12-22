@@ -24,6 +24,7 @@
         <a href="#posts">Posts</a>
         <a href="#education">Education</a>
         <a href="#interests">Interests</a>
+        <a href="#connect">Connect With Me</a>
         <a href="#contact">Contact</a>
     </nav>
 
@@ -93,6 +94,151 @@
                     <p>Course: Computer Science Engineering</p>
                     <p>Current Stage: B.Tech Student</p>
                 </article>
+            </section>
+
+            <!-- EXPERIMENT 3: CONNECT WITH ME FORM -->
+            <section id="connect" class="connect">
+                <h2>Get to Know Me / Connect With Me</h2>
+                <p>Share your details and interests, and I will get back to you.</p>
+
+                <form action="#" method="post" class="connect-form">
+
+                    <!-- 1. PERSONAL DETAILS -->
+                    <fieldset>
+                        <legend>Personal Details</legend>
+
+                        <div class="field">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob">
+                        </div>
+
+                        <div class="field">
+                            <span class="group-label">Gender</span>
+                            <div class="options">
+                                <span class="option"><input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label></span>
+
+                                <span class="option"><input type="radio" id="male" name="gender" value="male"> <label for="male">Male</label></span>
+
+                                <span class="option"><input type="radio" id="other" name="gender" value="other"> <label for="other">Prefer not to say</label></span>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- 2. CONTACT INFORMATION -->
+                    <fieldset>
+                        <legend>Contact Information</legend>
+
+                        <div class="field">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number">
+                        </div>
+
+                        <div class="field">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city">
+                        </div>
+
+                        <div class="field full">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- 3. PROFESSIONAL / ACADEMIC DETAILS -->
+                    <fieldset>
+                        <legend>Professional / Academic Details</legend>
+
+                        <div class="field">
+                            <label for="institution">Institution / Organization</label>
+                            <input type="text" id="institution" name="institution">
+                        </div>
+
+                        <div class="field">
+                            <label for="designation">Designation</label>
+                            <select id="designation" name="designation">
+                                <option value="">-- Select --</option>
+                                <option>Student</option>
+                                <option>Faculty</option>
+                                <option>Working Professional</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="study">Area of Study</label>
+                            <input type="text" id="study" name="study">
+                        </div>
+                    </fieldset>
+
+                    <!-- 4. INTERESTS -->
+                    <fieldset>
+                        <legend>Interests</legend>
+
+                        <div class="field full">
+                            <span class="group-label">Areas of Interest</span>
+                            <div class="options">
+                                <span class="option"><input type="checkbox" id="tech" name="interests" value="technology"> <label for="tech">Technology</label></span>
+
+                                <span class="option"><input type="checkbox" id="sports" name="interests" value="sports"> <label for="sports">Sports</label></span>
+
+                                <span class="option"><input type="checkbox" id="music" name="interests" value="music"> <label for="music">Music</label></span>
+
+                                <span class="option"><input type="checkbox" id="art" name="interests" value="art"> <label for="art">Art and Design</label></span>
+
+                                <span class="option"><input type="checkbox" id="reading" name="interests" value="reading"> <label for="reading">Reading</label></span>
+                            </div>
+                        </div>
+
+                        <div class="field full">
+                            <label for="skills">Skills</label>
+                            <input type="text" id="skills" name="skills" placeholder="e.g. HTML, CSS, Python">
+                        </div>
+                    </fieldset>
+
+                    <!-- 5. PURPOSE OF CONTACT -->
+                    <fieldset>
+                        <legend>Purpose of Contact</legend>
+
+                        <div class="field full">
+                            <div class="options">
+                                <span class="option"><input type="radio" id="collab" name="purpose" value="collaboration"> <label for="collab">Collaboration</label></span>
+
+                                <span class="option"><input type="radio" id="project" name="purpose" value="project"> <label for="project">Project Discussion</label></span>
+
+                                <span class="option"><input type="radio" id="network" name="purpose" value="networking"> <label for="network">Networking</label></span>
+
+                                <span class="option"><input type="radio" id="general" name="purpose" value="general"> <label for="general">General Enquiry</label></span>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- 6. ADDITIONAL INFORMATION -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+
+                        <div class="field full">
+                            <label for="message">Message or Introduction</label>
+                            <textarea id="message" name="message" rows="5"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- BUTTONS -->
+                    <div class="buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </div>
+
+                </form>
             </section>
 
         </main>

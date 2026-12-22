@@ -93,3 +93,75 @@ footer {
     padding: 20px 8%;
     margin-top: 40px;
 }
+
+/* =====================================================
+   EXPERIMENT 3: CONNECT WITH ME FORM
+   CSS only for layout, spacing and alignment
+   ===================================================== */
+
+.connect-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Each fieldset: 2-column grid of fields */
+.connect-form fieldset {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 30px;
+    padding: 16px 20px;
+    min-width: 0;
+}
+
+.connect-form legend {
+    padding: 0 6px;
+}
+
+/* One field = label on top, input below */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Fields that take the full row */
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="tel"],
+.field input[type="date"],
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+/* Radio buttons and checkboxes in one wrapping row */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+}
+
+/* Keep each radio/checkbox next to its label */
+.option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Submit and Reset side by side */
+.buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.buttons button {
+    padding: 8px 24px;
+}
