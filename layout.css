@@ -165,3 +165,84 @@ footer {
 .buttons button {
     padding: 8px 24px;
 }
+
+/* =====================================================
+   EXPERIMENT 4: RESPONSIVE LAYOUT (media queries)
+   Desktop : above 1024px  (styles above)
+   Tablet  : 601px to 1024px
+   Mobile  : 600px and below
+   ===================================================== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+        padding: 24px 5%;
+    }
+
+    header,
+    nav,
+    footer {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    /* 2 posts per row */
+    #posts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    /* Sidebar moves below the main content */
+    .container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 20px 16px;
+    }
+
+    header,
+    footer {
+        padding: 16px;
+    }
+
+    /* Menu becomes a 2-column grid of links */
+    nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    /* 1 post per row */
+    #posts {
+        grid-template-columns: 1fr;
+    }
+
+    /* Form: one field per row, full-width buttons */
+    .connect-form fieldset {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+
+    p,
+    li,
+    a {
+        overflow-wrap: anywhere;
+    }
+}
