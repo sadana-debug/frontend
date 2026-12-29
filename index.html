@@ -25,6 +25,7 @@
         <a href="#education">Education</a>
         <a href="#interests">Interests</a>
         <a href="#connect">Connect With Me</a>
+        <a href="#dashboard">Dashboard</a>
         <a href="#contact">Contact</a>
     </nav>
 
@@ -272,6 +273,109 @@
         </aside>
 
     </div>
+
+    <!-- EXPERIMENT 5: DASHBOARD -->
+    <section id="dashboard" class="dashboard">
+
+        <!-- Dashboard header (Flexbox) -->
+        <header class="dash-header">
+            <h2>My Dashboard</h2>
+            <div class="user">
+                <img src="profile.jpeg" alt="Sadana profile picture" width="40">
+                <span>Sadana T</span>
+            </div>
+        </header>
+
+        <div class="dash-layout">
+
+            <!-- Dashboard sidebar menu -->
+            <nav class="dash-sidebar" aria-label="Dashboard menu">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="#summary">Profile Summary</a></li>
+                    <li><a href="#stats">Statistics</a></li>
+                    <li><a href="#activity">Activity</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#notifications">Notifications</a></li>
+                </ul>
+            </nav>
+
+            <!-- Dashboard main area (Grid of cards) -->
+            <div class="dash-main">
+
+                <article id="summary" class="card summary">
+                    <img src="profile.jpeg" alt="Sadana profile picture" width="90">
+                    <div>
+                        <h3>Sadana T</h3>
+                        <p>B.Tech Computer Science Engineering</p>
+                        <p>Learning HTML, CSS and frontend development</p>
+                    </div>
+                </article>
+
+                <div id="stats" class="stats">
+                    <article class="card stat">
+                        <h3>Posts</h3>
+                        <p class="number">3</p>
+                    </article>
+                    <article class="card stat">
+                        <h3>Experiments Done</h3>
+                        <p class="number">5</p>
+                    </article>
+                    <article class="card stat">
+                        <h3>Skills</h3>
+                        <p class="number">4</p>
+                    </article>
+                    <article class="card stat">
+                        <h3>Interests</h3>
+                        <p class="number">5</p>
+                    </article>
+                </div>
+
+                <article id="activity" class="card">
+                    <h3>Activity Overview</h3>
+                    <ul>
+                        <li>Built personal website layout (Experiment 1)</li>
+                        <li>Converted page to semantic HTML (Experiment 2)</li>
+                        <li>Added Connect With Me form (Experiment 3)</li>
+                        <li>Made the website responsive (Experiment 4)</li>
+                        <li>Added this dashboard (Experiment 5)</li>
+                    </ul>
+                </article>
+
+                <article id="projects" class="card">
+                    <h3>Projects</h3>
+                    <div class="project-list">
+                        <div>
+                            <h4>Personal Website</h4>
+                            <p>HTML, CSS, Flexbox, Grid</p>
+                        </div>
+                        <div>
+                            <h4>Connect With Me Form</h4>
+                            <p>HTML form with fieldsets and labels</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="notifications" class="card">
+                    <h3>Notifications</h3>
+                    <ul>
+                        <li>New message received from the Connect form</li>
+                        <li>Lab record submission due this week</li>
+                        <li>Repository updated on GitHub</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Recent Updates</h3>
+                    <ul>
+                        <li>Added media queries for tablet and mobile</li>
+                        <li>Added dashboard section</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
 
     <!-- FOOTER -->
     <footer id="contact">

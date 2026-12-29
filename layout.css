@@ -246,3 +246,161 @@ img {
         overflow-wrap: anywhere;
     }
 }
+
+/* =====================================================
+   EXPERIMENT 5: DASHBOARD (Flexbox + CSS Grid)
+   ===================================================== */
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 8%;
+}
+
+/* FLEXBOX: dashboard header */
+.dash-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 0;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* GRID: sidebar + main area */
+.dash-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+}
+
+/* FLEXBOX: sidebar menu */
+.dash-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+}
+
+.dash-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 18px;
+}
+
+/* GRID: dashboard cards */
+.dash-main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    border: 1px solid;
+}
+
+.card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-left: 18px;
+}
+
+/* Profile summary spans both columns */
+.summary {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Statistics: 4 cards in one row */
+.stats {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.number {
+    font-size: 28px;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Dashboard: TABLET */
+@media (max-width: 1024px) {
+    .dashboard {
+        padding: 24px 5%;
+    }
+
+    .dash-layout {
+        grid-template-columns: 1fr;
+    }
+
+    /* Sidebar menu becomes a row */
+    .dash-sidebar ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Dashboard: MOBILE */
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 20px 16px;
+    }
+
+    .dash-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+    }
+
+    .dash-sidebar {
+        display: flex;
+        padding: 0;
+    }
+
+    .dash-main,
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+}
